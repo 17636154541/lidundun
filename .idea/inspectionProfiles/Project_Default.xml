@@ -1,0 +1,77 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="false" level="WARNING" enabled_by_default="false">
+      <option name="ignoredPackages">
+        <list>
+          <option value="albucore" />
+          <option value="albumentations" />
+          <option value="annotated-types" />
+          <option value="anyio" />
+          <option value="astor" />
+          <option value="beautifulsoup4" />
+          <option value="certifi" />
+          <option value="cffi" />
+          <option value="charset-normalizer" />
+          <option value="colorama" />
+          <option value="cryptography" />
+          <option value="decorator" />
+          <option value="distro" />
+          <option value="docx2pdf" />
+          <option value="filelock" />
+          <option value="fire" />
+          <option value="fonttools" />
+          <option value="fsspec" />
+          <option value="grpcio" />
+          <option value="h11" />
+          <option value="hanlp" />
+          <option value="httpcore" />
+          <option value="httpx" />
+          <option value="huggingface-hub" />
+          <option value="idna" />
+          <option value="imageio" />
+          <option value="interchange" />
+          <option value="jiter" />
+          <option value="joblib" />
+          <option value="lxml" />
+          <option value="openai" />
+          <option value="opencv-contrib-python" />
+          <option value="opencv-python" />
+          <option value="opencv-python-headless" />
+          <option value="opt-einsum" />
+          <option value="paddleocr" />
+          <option value="paddlepaddle" />
+          <option value="pandas" />
+          <option value="pansi" />
+          <option value="pdfplumber" />
+          <option value="py2neo" />
+          <option value="pydantic" />
+          <option value="pymilvus" />
+          <option value="python-dateutil" />
+          <option value="python-docx" />
+          <option value="requests" />
+          <option value="scikit-image" />
+          <option value="scikit-learn" />
+          <option value="scipy" />
+          <option value="sentence-transformers" />
+          <option value="shapely" />
+          <option value="tifffile" />
+          <option value="tokenizers" />
+          <option value="torch" />
+          <option value="tqdm" />
+          <option value="transformers" />
+          <option value="typing-inspection" />
+          <option value="Cython" />
+          <option value="hanlp_common" />
+          <option value="hanlp_downloader" />
+          <option value="hanlp_trie" />
+          <option value="Jinja2" />
+          <option value="lazy_loader" />
+          <option value="MarkupSafe" />
+          <option value="pdfminer.six" />
+          <option value="pydantic_core" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>

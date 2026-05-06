@@ -1,0 +1,14 @@
+{
+  "invoice_type": "20100 小票(非中国大陆)",
+  "bill_number": "0812",
+  "bill_date": "2025-04-21",
+  "issuer_name": "大阪第一交通株式会社 りんくう営業所",
+  "issuer_tax_id": "",
+  "issuer_address": "",
+  "gross_amount": "21340",
+  "total_tax": "2134",
+  "tip_amount": "0",
+  "discount_amount": "1120",
+  "currency_code": "JPY",
+  "Kind": "交通"
+}

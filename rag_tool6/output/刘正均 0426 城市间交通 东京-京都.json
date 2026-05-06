@@ -1,0 +1,14 @@
+{
+  "invoice_type": "20100 小票(非中国大陆)",
+  "bill_number": "N05360",
+  "bill_date": "2025-04-26",
+  "issuer_name": "東京（都区内）→京都（市内）",
+  "issuer_tax_id": "",
+  "issuer_address": "",
+  "gross_amount": "19440",
+  "total_tax": "0",
+  "tip_amount": "0",
+  "discount_amount": "0",
+  "currency_code": "JPY",
+  "Kind": "交通"
+}

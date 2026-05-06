@@ -1,0 +1,14 @@
+{
+  "invoice_type": "20100",
+  "bill_number": "1656620",
+  "bill_date": "2025-10-30",
+  "issuer_name": "PARADISE HOTEL BUSAN",
+  "issuer_tax_id": "",
+  "issuer_address": "48099 Busan-si Haeundae-gu, Haeundaehaebyeon-ro 296, Korea",
+  "gross_amount": "1470956.00",
+  "total_tax": "",
+  "tip_amount": "",
+  "discount_amount": "",
+  "currency_code": "KRW",
+  "Kind": "住宿"
+}
